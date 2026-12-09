@@ -12,9 +12,12 @@ spec:
       labels:
         app: demo
     spec:
+      imagePullSecrets:
+      - name: acr-secret
       containers:
       - name: demo
-        image: reyadevopsacr.azurecr.io/demo-app:latest
+        image: vikasdevopsacr9696.azurecr.io/demo-app:latest
+        imagePullPolicy: Always
         ports:
         - containerPort: 80
 ---

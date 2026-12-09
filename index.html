@@ -1,117 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Fancy DevOps App</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Poppins', sans-serif;
-    }
-
-    body {
-      height: 100vh;
-      background: linear-gradient(270deg, #6a11cb, #2575fc);
-      background-size: 400% 400%;
-      animation: gradientBG 10s ease infinite;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      color: white;
-    }
-
-    @keyframes gradientBG {
-      0% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-      100% { background-position: 0% 50%; }
-    }
-
-    .card {
-      background: rgba(255, 255, 255, 0.15);
-      backdrop-filter: blur(12px);
-      border-radius: 20px;
-      padding: 50px;
-      width: 90%;
-      max-width: 500px;
-      text-align: center;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
-      animation: float 4s ease-in-out infinite;
-    }
-
-    @keyframes float {
-      0% { transform: translateY(0px); }
-      50% { transform: translateY(-12px); }
-      100% { transform: translateY(0px); }
-    }
-
-    h1 {
-      font-size: 2.8rem;
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-
-    h1 span {
-      color: #ffdd57;
-    }
-
-    p {
-      font-size: 1.1rem;
-      margin-bottom: 30px;
-      opacity: 0.9;
-    }
-
-    .badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.2);
-      padding: 8px 18px;
-      border-radius: 50px;
-      font-size: 0.9rem;
-      margin-bottom: 25px;
-    }
-
-    button {
-      padding: 14px 35px;
-      font-size: 1rem;
-      border: none;
-      border-radius: 30px;
-      background: linear-gradient(45deg, #ff512f, #f09819);
-      color: white;
-      cursor: pointer;
-      transition: transform 0.3s, box-shadow 0.3s;
-    }
-
-    button:hover {
-      transform: scale(1.08);
-      box-shadow: 0 12px 25px rgba(0,0,0,0.4);
-    }
-
-    footer {
-      margin-top: 25px;
-      font-size: 0.8rem;
-      opacity: 0.7;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vikas Jagtap | Azure DevOps Project</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;background:#071222;color:#eaf3ff;line-height:1.6}main{max-width:1100px;margin:auto;padding:32px 22px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:1px;color:#69caff}.pill{border:1px solid #315573;border-radius:30px;padding:6px 15px;font-size:13px;color:#a9d9ff}.hero{text-align:center;padding:85px 0 60px}h1{font-size:clamp(36px,7vw,72px);line-height:1.1;margin:16px 0;letter-spacing:-2px}h1 span{color:#53baff}.eyebrow{color:#69caff;text-transform:uppercase;letter-spacing:3px;font-size:13px;font-weight:700}.muted,p{color:#a9bbd0}.hero p{max-width:650px;margin:20px auto}.btn{display:inline-block;background:#087bdb;color:white;text-decoration:none;padding:12px 22px;border-radius:9px;font-weight:700;margin:10px 4px}.btn:hover{background:#0865b5}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:#101f33;border:1px solid #253c55;border-radius:15px;padding:23px}.card h3{margin:8px 0;color:#f2f7ff}.card p{font-size:14px;margin:0;overflow-wrap:anywhere}.num{color:#69caff;font-size:13px;font-weight:700}.pipeline{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;padding:24px;background:#101f33;border:1px solid #253c55;border-radius:15px}.node{padding:12px 16px;border:1px solid #37658c;border-radius:8px;background:#142b45;font-weight:600}.arrow{color:#69caff}section{margin-bottom:40px}footer{text-align:center;border-top:1px solid #253c55;padding:24px;color:#a9bbd0;font-size:14px}a{color:#69caff}
+</style>
 </head>
-
-<body>
-  <div class="card">
-    <div class="badge">🚀 Azure DevOps Deployment</div>
-    <h1>Hello <span>World</span></h1>
-    <p>
-      This MicroService app is deployed using <b>Azure DevOps CI/CD</b><br>
-      running beautifully on <b>Kubernetes</b>.
-    </p>
-    <button>✨ Deployed Successfully</button>
-    <footer>
-      Powered by DevOps • Cloud • Automation
-    </footer>
-  </div>
-</body>
-</html>
+<body><main>
+<header><div class="brand">VIKAS / DEVOPS</div><div class="pill">Azure Cloud &amp; Kubernetes Lab</div></header>
+<section class="hero"><div class="eyebrow">Cloud Engineering Project</div><h1>Azure DevOps<br><span>CI/CD Pipeline</span></h1><p>Built by Vikas Jagtap. An automated container delivery workflow using GitHub, Azure Pipelines, Docker, Azure Container Registry and Azure Kubernetes Service.</p><a class="btn" href="https://github.com/vikasjagtap9696/azure-devops-project">View GitHub Project</a><a class="btn" href="#architecture">Explore Architecture</a></section>
+<section id="architecture"><h2>Pipeline Architecture</h2><div class="pipeline"><span class="node">GitHub</span><span class="arrow">→</span><span class="node">Azure Pipelines</span><span class="arrow">→</span><span class="node">Docker</span><span class="arrow">→</span><span class="node">ACR</span><span class="arrow">→</span><span class="node">AKS</span></div></section>
+<section><h2>Project Infrastructure</h2><div class="grid">
+<article class="card"><div class="num">01 / CI/CD</div><h3>Azure DevOps</h3><p>Project: vikasdevops<br>Automated build and deployment stages.</p></article>
+<article class="card"><div class="num">02 / BUILD</div><h3>Docker</h3><p>Container image: demo-app:latest</p></article>
+<article class="card"><div class="num">03 / REGISTRY</div><h3>Azure Container Registry</h3><p>vikasdevopsacr9696.azurecr.io</p></article>
+<article class="card"><div class="num">04 / DEPLOY</div><h3>Azure Kubernetes Service</h3><p>Cluster: vikasaks<br>Region: East Asia</p></article>
+<article class="card"><div class="num">05 / AUTOMATION</div><h3>Self-hosted Agent</h3><p>Pool: self-hosted-linux<br>Agent: agent-01</p></article>
+<article class="card"><div class="num">06 / NETWORK</div><h3>Load Balancer</h3><p>HTTP application delivery on port 80.</p></article>
+</div></section>
+<footer>Designed by Vikas Jagtap · Cloud &amp; DevOps Engineering · <a href="https://vikasjagtap.tech">Portfolio</a></footer>
+</main></body></html>
